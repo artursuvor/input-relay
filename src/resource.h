@@ -1,0 +1,10 @@
+#define IDD_MAIN 100
+#define IDC_MIC_DEVICE 101
+#define IDC_PC_DEVICE 102
+#define IDC_CABLE_DEVICE 103
+#define IDC_MIC 104
+#define IDC_PC 105
+#define IDC_STOP 106
+#define IDC_REFRESH 107
+#define IDC_STATUS 108
+#define IDC_HOTKEY 109

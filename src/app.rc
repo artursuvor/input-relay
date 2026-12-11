@@ -1,0 +1,24 @@
+#include <windows.h>
+#include "resource.h"
+
+IDD_MAIN DIALOGEX 0, 0, 308, 242
+STYLE DS_SETFONT | DS_MODALFRAME | DS_CENTER | WS_CAPTION | WS_SYSMENU | WS_MINIMIZEBOX
+CAPTION "Input Relay"
+FONT 9, "Segoe UI"
+BEGIN
+    GROUPBOX        "Send to your call or recorder", -1, 10, 7, 288, 54
+    PUSHBUTTON      "&Microphone", IDC_MIC, 19, 23, 90, 22
+    PUSHBUTTON      "&Computer audio", IDC_PC, 114, 23, 101, 22
+    PUSHBUTTON      "&Stop", IDC_STOP, 220, 23, 69, 22
+    LTEXT           "", IDC_HOTKEY, 20, 47, 269, 11
+    LTEXT           "Microphone source", -1, 13, 69, 282, 11
+    COMBOBOX        IDC_MIC_DEVICE, 12, 81, 284, 90, CBS_DROPDOWNLIST | WS_VSCROLL | WS_TABSTOP
+    LTEXT           "Computer audio source (speakers or headphones)", -1, 13, 101, 282, 11
+    COMBOBOX        IDC_PC_DEVICE, 12, 113, 284, 90, CBS_DROPDOWNLIST | WS_VSCROLL | WS_TABSTOP
+    LTEXT           "Destination (playback side of your virtual cable)", -1, 13, 133, 282, 11
+    COMBOBOX        IDC_CABLE_DEVICE, 12, 145, 284, 90, CBS_DROPDOWNLIST | WS_VSCROLL | WS_TABSTOP
+    LTEXT           "With VB-CABLE, choose CABLE Input here and CABLE Output as the microphone in your call or recorder.", -1, 13, 166, 282, 26
+    CONTROL         "", -1, "Static", SS_ETCHEDHORZ, 12, 196, 284, 1
+    LTEXT           "", IDC_STATUS, 13, 205, 200, 34
+    PUSHBUTTON      "&Refresh devices", IDC_REFRESH, 220, 205, 76, 20
+END
